@@ -14,7 +14,6 @@
 ## 연락처
 - 이메일: peppydaniel79@gmail.com
 
-![Uploading 1796016231044.jpg…]()
   
 # 〈고요한 방어선 (Silent Perimeter)〉 — AI 멀티미디어 제작 기록
 
@@ -22,7 +21,7 @@
 비 오는 밤, 창밖의 도시 불빛과 따뜻한 스탠드 조명 아래 푸른 네트워크 방어막이 떠 있는 보안 작업 공간을 표현한 디지털 일러스트입니다.
 
 <p align="center">
-  <img src="assets/silent_perimeter.png" alt="고요한 방어선 디지털 일러스트" width="720" />
+  <img src="1796016231044.png" alt="고요한 방어선 디지털 일러스트" width="720" />
 </p>
 
 ## 2. 제작 의도
